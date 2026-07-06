@@ -1,0 +1,32 @@
+```
+└── 📁codepen
+    └── 📁mug-store
+        └── 📁public
+            ├── favicon.svg
+            ├── icons.svg
+        └── 📁src
+            └── 📁assets
+                ├── hero.png
+                ├── react.svg
+                ├── vite.svg
+            └── 📁components
+                ├── Footer.jsx
+                ├── Hero.jsx
+                ├── Navbar.jsx
+                ├── ProductCard.jsx
+                ├── ProductGrid.jsx
+            └── 📁data
+                ├── products.js
+            └── 📁pages
+                ├── Home.jsx
+            ├── App.css
+            ├── App.jsx
+            ├── index.css
+            ├── main.jsx
+        ├── .gitignore
+        ├── eslint.config.js
+        ├── index.html
+        ├── package.json
+        ├── README.md
+        └── vite.config.js
+```
