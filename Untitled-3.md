@@ -1,0 +1,36 @@
+```
+└── 📁mugsys-mugs
+    └── 📁.github
+            └── 📁workflow
+                        ├── deploy.yml
+                            └── 📁public
+                                    ├── favicon.svg
+                                            ├── icons.svg
+                                                └── 📁src
+                                                        └── 📁assets
+                                                                    ├── butterflysodalogo.png
+                                                                                ├── soda-glass.png
+                                                                                            ├── sodaCluster-removebg-preview.png
+                                                                                                    └── 📁components
+                                                                                                                ├── ArrowPillButton.jsx
+                                                                                                                            ├── CircleArrowButton.jsx
+                                                                                                                                        ├── Footer.jsx
+                                                                                                                                                    ├── Hero.jsx
+                                                                                                                                                                ├── Navbar.jsx
+                                                                                                                                                                            ├── ProductCard.jsx
+                                                                                                                                                                                        ├── ProductGrid.jsx
+                                                                                                                                                                                                └── 📁data
+                                                                                                                                                                                                            ├── products.js
+                                                                                                                                                                                                                    ├── App.jsx
+                                                                                                                                                                                                                            ├── index.css
+                                                                                                                                                                                                                                    ├── main.jsx
+                                                                                                                                                                                                                                        ├── .gitignore
+                                                                                                                                                                                                                                            ├── .oxlintrc.json
+                                                                                                                                                                                                                                                ├── index.html
+                                                                                                                                                                                                                                                    ├── package-lock.json
+                                                                                                                                                                                                                                                        ├── package.json
+                                                                                                                                                                                                                                                            ├── README.md
+                                                                                                                                                                                                                                                                ├── Untitled-1.md
+                                                                                                                                                                                                                                                                    ├── Untitled-2.md
+                                                                                                                                                                                                                                                                        └── vite.config.js
+                                                                                                                                                                                                                                                                        ``````

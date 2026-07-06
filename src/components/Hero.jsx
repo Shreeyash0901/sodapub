@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 
 import ArrowPillButton from "./ArrowPillButton";
-import sodaGlass from "../assets/sodaCluster-removebg-preview.png";
+import sodaGlass from "../assets/soda-glass.png";
 
 const bullets = [
   {

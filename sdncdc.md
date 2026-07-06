@@ -1,0 +1,31 @@
+```
+└── 📁mugsys-mugs
+    └── 📁mugsys-mugs
+        └── 📁public
+            ├── favicon.svg
+            ├── icons.svg
+        └── 📁src
+            └── 📁assets
+                ├── butterflysodalogo.png
+                ├── soda-glass.png
+            └── 📁components
+                ├── ArrowPillButton.jsx
+                ├── CircleArrowButton.jsx
+                ├── Footer.jsx
+                ├── Hero.jsx
+                ├── Navbar.jsx
+                ├── ProductCard.jsx
+                ├── ProductGrid.jsx
+            └── 📁data
+                ├── products.js
+            ├── App.jsx
+            ├── index.css
+            ├── main.jsx
+        ├── .oxlintrc.json
+        ├── index.html
+        ├── package-lock.json
+        ├── package.json
+        ├── README.md
+        ├── vite.config.js
+    └── package-lock.json
+```
